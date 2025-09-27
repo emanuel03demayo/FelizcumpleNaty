@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Un Día Muy Especial para Ti!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- Estilos Generales --- */
+        body {
+            font-family: 'Playfair Display', serif; /* Fuente elegante para el cuerpo */
+            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%); /* Degradado rosa pálido y suave */
+            color: #4a4a4a;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden; /* Para que el confeti no cause scroll */
+            position: relative;
+        }
+
+        /* --- Contenedor de la Tarjeta --- */
+        .elegant-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            padding: 50px 40px;
+            max-width: 700px;
+            width: 90%;
+            position: relative;
+            z-index: 10;
+            animation: fadeInScale 1s ease-out forwards; /* Animación de entrada */
+            border: 2px solid #ffab91; /* Borde delicado */
+        }
+
+        /* Animación de entrada para la tarjeta */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* --- Títulos --- */
+        h1 {
+            font-family: 'Dancing Script', cursive; /* Fuente caligráfica para el título principal */
+            color: #d81b60; /* Rosa oscuro vibrante */
+            font-size: 4.5em; /* Más grande y prominente */
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.1);
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #777;
+            font-size: 1.6em;
+            margin-top: 5px;
+            margin-bottom: 30px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- Imagen de la Cumpleañera --- */
+        .birthday-photo {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%; /* Redonda */
+            object-fit: cover;
+            margin: 25px auto;
+            border: 6px solid #ff8a65; /* Borde más grueso y cálido */
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.4s ease-in-out; /* Efecto al pasar el ratón */
+        }
+
+        .birthday-photo:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        /* --- Mensaje Principal --- */
+        .elegant-message {
+            font-size: 1.3em;
+            line-height: 1.8;
+            margin-top: 35px;
+            color: #555;
+            max-width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease-out 0.5s forwards; /* Animación de entrada */
+            opacity: 0; /* Empieza invisible */
+        }
+
+        /* Animación de entrada para el mensaje */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .elegant-message strong {
+            color: #d81b60;
+            font-weight: 700;
+        }
+
+        /* --- Botón de Confeti --- */
+        .confetti-button {
+            background-color: #ffab91; /* Naranja-rosa suave */
+            color: #ffffff;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 35px;
+            font-size: 1.2em;
+            cursor: pointer;
+            outline: none;
+            box-shadow: 0 6px 20px rgba(255, 171, 145, 0.5);
+            transition: all 0.3s ease;
+            margin-top: 40px;
+        }
+
+        .confetti-button:hover {
+            background-color: #ff8a65; /* Tono más oscuro al pasar el ratón */
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(255, 138, 101, 0.6);
+        }
+
+        /* --- Estilos para el confeti --- */
+        .confetti {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: transparent;
+            animation: confetti-fall linear forwards;
+            pointer-events: none;
+            z-index: 1;
+            border-radius: 50%; /* Confeti redondo */
+            opacity: 0; /* Inicia invisible */
+        }
+
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(-20px) rotateZ(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotateZ(1080deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="elegant-card">
+        <h1>¡Feliz Cumpleaños, Mi Querida Natalia!</h1>
+        <h2>Que la alegría y el amor te acompañen hoy y siempre</h2>
+        
+        <img src="./img/41d96c46-a258-4614-bd75-24c998843a06.jpg" height="250px" width="250px" alt="Foto de la cumpleañera" class="birthday-photo">
+        
+        <p class="elegant-message">
+¡Feliz vuelta al sol, Naty! Hoy el universo festeja porque un día como hoy nació una estrella con un brillo especial: tú. Cada año que pasa, tu luz se hace más intensa y hermosa.
+
+Que este nuevo ciclo sea como un lienzo en blanco para que pintes tus más grandes anhelos, y que cada día sea una pincelada de felicidad, amor y momentos que te roben el aliento. Gracias por ser tú, tan auténtica y especial.
+
+¡Que tengas el más mágico de los cumpleaños!            <br><br>
+            ¡Que tengas un día inolvidable!
+            <br>
+            Con todo mi corazón,
+            <br>
+            <strong>Y con mucho amor Emanuel</strong>
+        </p>
+
+        <button class="confetti-button" onclick="launchConfetti()">¡Haz Click para Celebrar!</button>
+    </div>
+
+    <script>
+        // Función para lanzar el confeti
+        function launchConfetti() {
+            const colors = ['#FFC107', '#FF4081', '#9C27B0', '#00BCD4', '#8BC34A', '#FF9800', '#F44336', '#E91E63', '#673AB7', '#2196F3']; // Colores más vibrantes y festivos
+            
+            for (let i = 0; i < 150; i++) { // Más confeti para un efecto más WOW
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.top = Math.random() * -20 + 'px'; // Inicia un poco por encima de la pantalla
+                confetti.style.animationDuration = Math.random() * 4 + 3 + 's'; // Duración de 3 a 7 segundos
+                confetti.style.animationDelay = Math.random() * 0.5 + 's'; // Pequeño retraso para que no salgan todos a la vez
+                confetti.style.opacity = 1; // Asegura que inicie visible
+
+                document.body.appendChild(confetti);
+
+                setTimeout(() => {
+                    confetti.remove();
+                }, parseFloat(confetti.style.animationDuration) * 1000 + (parseFloat(confetti.style.animationDelay) * 1000));
+            }
+        }
+    </script>
+
+</body>
+</html>
